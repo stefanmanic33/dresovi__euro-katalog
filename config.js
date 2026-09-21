@@ -189,6 +189,7 @@ window.CATALOG = {
       "Napoli",
       "Parma",
       "Roma",
+      "Sassuolo",
       "Torino",
       "Udinese",
       "Venezia",
