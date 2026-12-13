@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:46:28.630174Z",
+  "generatedAt": "2026-12-13T00:08:19.139645Z",
   "items": {
     "bundesliga/augsburg": [
       "catalog/bundesliga/augsburg/BUN-AUG-003.png",
@@ -319,6 +319,182 @@
       "catalog/bundesliga/werder-bremen/BUN-BRE-002.png",
       "catalog/bundesliga/werder-bremen/BUN-BRE-001.png",
       "catalog/bundesliga/werder-bremen/BUN-WER-001.png"
+    ],
+    "champions-league/aek-athens": [
+      "catalog/champions-league/aek-athens/UCL-001.jpg",
+      "catalog/champions-league/aek-athens/UCL-002.jpg",
+      "catalog/champions-league/aek-athens/UCL-003.jpg"
+    ],
+    "champions-league/arsenal": [
+      "catalog/champions-league/arsenal/UCL-001.jpg",
+      "catalog/champions-league/arsenal/UCL-002.jpg",
+      "catalog/champions-league/arsenal/UCL-003.jpg"
+    ],
+    "champions-league/aston-villa": [
+      "catalog/champions-league/aston-villa/UCL-001.jpg",
+      "catalog/champions-league/aston-villa/UCL-002.jpg",
+      "catalog/champions-league/aston-villa/UCL-003.jpg"
+    ],
+    "champions-league/atletico-madrid": [
+      "catalog/champions-league/atletico-madrid/UCL-001.jpg",
+      "catalog/champions-league/atletico-madrid/UCL-002.jpg",
+      "catalog/champions-league/atletico-madrid/UCL-003.jpg"
+    ],
+    "champions-league/barcelona": [
+      "catalog/champions-league/barcelona/UCL-001.jpg",
+      "catalog/champions-league/barcelona/UCL-002.jpg",
+      "catalog/champions-league/barcelona/UCL-003.jpg"
+    ],
+    "champions-league/bayern-munchen": [
+      "catalog/champions-league/bayern-munchen/UCL-001.jpg",
+      "catalog/champions-league/bayern-munchen/UCL-002.jpg",
+      "catalog/champions-league/bayern-munchen/UCL-003.jpg"
+    ],
+    "champions-league/bod-glimt": [
+      "catalog/champions-league/bod-glimt/UCL-001.jpg",
+      "catalog/champions-league/bod-glimt/UCL-002.jpg",
+      "catalog/champions-league/bod-glimt/UCL-003.jpg"
+    ],
+    "champions-league/borussia-dortmund": [
+      "catalog/champions-league/borussia-dortmund/UCL-001.jpg",
+      "catalog/champions-league/borussia-dortmund/UCL-002.jpg",
+      "catalog/champions-league/borussia-dortmund/UCL-003.jpg"
+    ],
+    "champions-league/club-brugge": [
+      "catalog/champions-league/club-brugge/UCL-001.jpg",
+      "catalog/champions-league/club-brugge/UCL-002.jpg",
+      "catalog/champions-league/club-brugge/UCL-003.jpg"
+    ],
+    "champions-league/como": [
+      "catalog/champions-league/como/UCL-001.jpg",
+      "catalog/champions-league/como/UCL-002.jpg",
+      "catalog/champions-league/como/UCL-003.jpg"
+    ],
+    "champions-league/fenerbahce": [
+      "catalog/champions-league/fenerbahce/UCL-001.jpg",
+      "catalog/champions-league/fenerbahce/UCL-002.jpg",
+      "catalog/champions-league/fenerbahce/UCL-003.jpg"
+    ],
+    "champions-league/feyenoord": [
+      "catalog/champions-league/feyenoord/UCL-001.jpg",
+      "catalog/champions-league/feyenoord/UCL-002.jpg",
+      "catalog/champions-league/feyenoord/UCL-003.jpg"
+    ],
+    "champions-league/galatasaray": [
+      "catalog/champions-league/galatasaray/UCL-001.jpg",
+      "catalog/champions-league/galatasaray/UCL-002.jpg",
+      "catalog/champions-league/galatasaray/UCL-003.jpg"
+    ],
+    "champions-league/inter": [
+      "catalog/champions-league/inter/UCL-001.jpg",
+      "catalog/champions-league/inter/UCL-002.jpg",
+      "catalog/champions-league/inter/UCL-003.jpg"
+    ],
+    "champions-league/lask": [
+      "catalog/champions-league/lask/UCL-001.jpg",
+      "catalog/champions-league/lask/UCL-002.jpg",
+      "catalog/champions-league/lask/UCL-003.jpg"
+    ],
+    "champions-league/lens": [
+      "catalog/champions-league/lens/UCL-001.jpg",
+      "catalog/champions-league/lens/UCL-002.jpg",
+      "catalog/champions-league/lens/UCL-003.jpg"
+    ],
+    "champions-league/lille": [
+      "catalog/champions-league/lille/UCL-001.jpg",
+      "catalog/champions-league/lille/UCL-002.jpg",
+      "catalog/champions-league/lille/UCL-003.jpg"
+    ],
+    "champions-league/liverpool": [
+      "catalog/champions-league/liverpool/UCL-001.jpg",
+      "catalog/champions-league/liverpool/UCL-002.jpg",
+      "catalog/champions-league/liverpool/UCL-003.jpg"
+    ],
+    "champions-league/manchester-city": [
+      "catalog/champions-league/manchester-city/UCL-001.jpg",
+      "catalog/champions-league/manchester-city/UCL-002.jpg",
+      "catalog/champions-league/manchester-city/UCL-003.jpg"
+    ],
+    "champions-league/manchester-united": [
+      "catalog/champions-league/manchester-united/UCL-001.jpg",
+      "catalog/champions-league/manchester-united/UCL-002.jpg",
+      "catalog/champions-league/manchester-united/UCL-003.jpg"
+    ],
+    "champions-league/napoli": [
+      "catalog/champions-league/napoli/UCL-001.jpg",
+      "catalog/champions-league/napoli/UCL-002.jpg",
+      "catalog/champions-league/napoli/UCL-003.jpg"
+    ],
+    "champions-league/paris-saint-germain": [
+      "catalog/champions-league/paris-saint-germain/UCL-001.jpg",
+      "catalog/champions-league/paris-saint-germain/UCL-002.jpg",
+      "catalog/champions-league/paris-saint-germain/UCL-003.jpg"
+    ],
+    "champions-league/porto": [
+      "catalog/champions-league/porto/UCL-001.jpg",
+      "catalog/champions-league/porto/UCL-002.jpg",
+      "catalog/champions-league/porto/UCL-003.jpg"
+    ],
+    "champions-league/psv": [
+      "catalog/champions-league/psv/UCL-001.jpg",
+      "catalog/champions-league/psv/UCL-002.jpg",
+      "catalog/champions-league/psv/UCL-003.jpg"
+    ],
+    "champions-league/rb-leipzig": [
+      "catalog/champions-league/rb-leipzig/UCL-001.jpg",
+      "catalog/champions-league/rb-leipzig/UCL-002.jpg",
+      "catalog/champions-league/rb-leipzig/UCL-003.jpg"
+    ],
+    "champions-league/real-betis": [
+      "catalog/champions-league/real-betis/UCL-001.jpg",
+      "catalog/champions-league/real-betis/UCL-002.jpg",
+      "catalog/champions-league/real-betis/UCL-003.jpg"
+    ],
+    "champions-league/real-madrid": [
+      "catalog/champions-league/real-madrid/UCL-001.jpg",
+      "catalog/champions-league/real-madrid/UCL-002.jpg",
+      "catalog/champions-league/real-madrid/UCL-003.jpg"
+    ],
+    "champions-league/roma": [
+      "catalog/champions-league/roma/UCL-001.jpg",
+      "catalog/champions-league/roma/UCL-002.jpg",
+      "catalog/champions-league/roma/UCL-003.jpg"
+    ],
+    "champions-league/sabah": [
+      "catalog/champions-league/sabah/UCL-001.jpg",
+      "catalog/champions-league/sabah/UCL-002.jpg"
+    ],
+    "champions-league/shakhtar-donetsk": [
+      "catalog/champions-league/shakhtar-donetsk/UCL-001.jpg",
+      "catalog/champions-league/shakhtar-donetsk/UCL-002.jpg",
+      "catalog/champions-league/shakhtar-donetsk/UCL-003.jpg"
+    ],
+    "champions-league/slavia-prague": [
+      "catalog/champions-league/slavia-prague/UCL-001.jpg",
+      "catalog/champions-league/slavia-prague/UCL-002.jpg",
+      "catalog/champions-league/slavia-prague/UCL-003.jpg"
+    ],
+    "champions-league/slovan-bratislava": [
+      "catalog/champions-league/slovan-bratislava/UCL-001.jpg",
+      "catalog/champions-league/slovan-bratislava/UCL-002.jpg"
+    ],
+    "champions-league/sporting-cp": [
+      "catalog/champions-league/sporting-cp/UCL-001.jpg",
+      "catalog/champions-league/sporting-cp/UCL-002.jpg"
+    ],
+    "champions-league/stuttgart": [
+      "catalog/champions-league/stuttgart/UCL-001.jpg",
+      "catalog/champions-league/stuttgart/UCL-002.jpg",
+      "catalog/champions-league/stuttgart/UCL-003.jpg"
+    ],
+    "champions-league/viking": [
+      "catalog/champions-league/viking/UCL-001.jpg",
+      "catalog/champions-league/viking/UCL-002.jpg"
+    ],
+    "champions-league/villarreal": [
+      "catalog/champions-league/villarreal/UCL-001.jpg",
+      "catalog/champions-league/villarreal/UCL-002.jpg",
+      "catalog/champions-league/villarreal/UCL-003.jpg"
     ],
     "deciji-dresovi": [
       "catalog/deciji-dresovi/DEC-DRE-360.jpg",
